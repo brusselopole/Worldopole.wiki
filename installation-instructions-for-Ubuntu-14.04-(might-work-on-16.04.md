@@ -19,4 +19,4 @@ Also, this config will work with https://letsencrypt.org/!
 # Setting up the page
 - Rename htaccess to .htaccess
 - Edit config.php file. Add your MySQL connexion information and the time delay between your timezone and GMT. (eg: Brussels is + 2 GMT)
-- Edit **functions.php** if you want to change the language (Line 13) **NOTE: YOU MUST KEEP "en" : true IN variables.json FILE.**
+- **NOTE: YOU MUST KEEP "en" : true IN variables.json FILE.**
