@@ -1,0 +1,36 @@
+## Requirements
+
+Access to variables.json file 
+
+## Modify the menu 
+
+You have 3 possibilities of menu entries : 
+
+### Simple link 
+
+`{
+"type"			: "link",
+"href"			: "pokemon",
+"locale"		: "NAV_POKEDEX",
+"icon"			: "fa-map-marker"
+}`
+
+if you don't want to use a translated string you can replace "locale" by "text" 
+Icons are coming from [FontAwesome](http://fontawesome.io/icons/) 
+
+
+### External link 
+
+`{
+"type"			: "link_external",
+"href"			: "https://www.facebook.com/brusselopole/",
+"text"			: "Facebook",
+"icon"			: "fa-facebook-square"
+}`
+
+### HTML content 
+
+`{
+"type"		: "html", 
+"value"		: "<img src='https://assets.pokemon.com/assets/cms2-fr-fr/img/misc/gus/buttons/logo-pokemon-79x45.png' class='img-responsive'>"
+}`
