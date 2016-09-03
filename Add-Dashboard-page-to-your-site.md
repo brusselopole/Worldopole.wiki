@@ -9,12 +9,12 @@ The variables.examples.json does not contain the dahsboard link as it need some 
 So you'll need to add an extra value in the menu array : 
 
 
-`{`
-`"type"			: "link",`
-`"href"			: "dashboard",`
-`"text"			: "Dashboard",`
-`"icon"			: "fa-tachometer"`
-`}`
+`{
+"type"			: "link",
+"href"			: "dashboard",
+"text"			: "Dashboard",
+"icon"			: "fa-tachometer"
+}`
 
 This entry will add a link to the dashboard page. 
 
