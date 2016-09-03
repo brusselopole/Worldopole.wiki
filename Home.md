@@ -1,6 +1,6 @@
 Welcome to the Worldopole wiki!
 
-- [Install](https://github.com/brusselopole/Worldopole/wiki/installation-instructions-for-Ubuntu-14.04-(might-work-on-16.04)
+- [Install](https://github.com/brusselopole/Worldopole/wiki/Installation-instructions)
 
 - [Edit Menu](https://github.com/brusselopole/Worldopole/wiki/Editing-menu)
 
