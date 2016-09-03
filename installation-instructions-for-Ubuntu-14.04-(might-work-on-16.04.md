@@ -12,7 +12,8 @@
 - $ sudo a2enmod rewrite
 - $ sudo service apache2 restart
 - $ sudo nano /etc/apache2/sites-enabled/mysite.conf
-- Remove everything and past this, http://pastebin.com/raw/4gCE1nHw ! This will make your file work with the httaccess we provide under http and https, also if you are running MAP on the same server will move the map under yourdomain.xyz/go/
+- Remove everything and past this, http://pastebin.com/raw/4gCE1nHw ! This will make your file work with the httaccess we provide under http and https, also if you are running MAP on the same server will move the map under yourdomain.xyz/go/.
+Also, this config will work with https://letsencrypt.org/! Might write a guide on how to LetsEncrypt!
 
 # Setting up the page
 - Rename htaccess to .htaccess
