@@ -8,7 +8,7 @@
 - First add a page in pages folder 
 The page must be named following this convention : 
 
-`**page_name**.page.php `
+`page_name.page.php `
 
 As Worldpage is based on Bootstrap, you must start your page by a row. 
 
@@ -25,14 +25,14 @@ As Worldpage is based on Bootstrap, you must start your page by a row.
 
 At this moment, you can access to your page using the page GET param. 
 
-`http://HOST.TLD/?page=**page_name**`
+`http://HOST.TLD/?page=page_name`
 
 
 ## Create a SEO friendly URL 
 
 Edit .htaccess file to add your URL 
 
-`RewriteRule ^**FRIENDLY_URL**$		index.php?page=**page_name** 	[QSA,NC,L]`
+`RewriteRule ^FRIENDLY_URL$		index.php?page=page_name 	[QSA,NC,L]`
 
 
 ## Add your page to your menu 
