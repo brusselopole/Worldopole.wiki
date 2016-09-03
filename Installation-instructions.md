@@ -5,7 +5,7 @@
 - Mod_Rewrite (htaccess)
 - Existing PokemonGo-Map Mysql database
 
-# Installing Apache2
+## Installing Apache2
 - $ sudo apt-get update && sudo apt-get upgrade
 - $ sudo apt-get install apache2 apache2-doc apache2-utils
 - $ sudo a2dismod mpm_event && sudo a2enmod mpm_prefork
@@ -16,7 +16,20 @@
 Also, this config will work with https://letsencrypt.org/! 
 - LetsEncrypt.org guide: https://certbot.eff.org/#ubuntutrusty-apache
 
-# Setting up the page
-- Rename htaccess to .htaccess
-- Edit config.php file. Add your MySQL connexion information and the time delay between your timezone and GMT. (eg: Brussels is + 2 GMT)
-- **NOTE: YOU MUST KEEP "en" : true IN variables.json FILE.**
+
+## Install 
+
+- Clone the repo on your webdirectory or directly download it and upload it via FTP/sFTP
+- Edit config.php with you database details
+- Rename "htaccess" to ".htaccess"
+- In case you are under Ubuntu 14 or 16 with apache2 add this to "/etc/apache2/sites-available/yoursite"
+- http://pastebin.com/y1GSNvsc otherways SEO Friendly URLS might not work.
+- Edit "core/json/variables.json" to change Your site name,Description,City, GMaps API Key, Time interval and few other settings.
+- Go to the URL of your directory 
+
+### In case of problem 
+Check /core/json/ & /install/ folders rights 
+Apache user must be able to read and write files on it. 
+
+**YOU MUST KEEP "en" : true IN variables.json FILE.** 
+**You can add or remove others languague following other existing language example.** 
