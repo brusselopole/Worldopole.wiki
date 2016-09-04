@@ -16,6 +16,9 @@ If you can configure your server, please use
 Ubuntu/Debian
 `sudo dpkg-reconfigure tzdata` 
 
+RHEL/SLES/Fedora/CentOS
+`sudo timedatectl`
+
 Other distributions
 `
 cp /usr/share/zoneinfo/CONTINENT/CITY /etc/localtime
