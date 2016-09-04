@@ -4,6 +4,9 @@ Access to variables.json file
 
 ## Modify the menu 
 
+Menu can be modified and ordered as you want. 
+You can add or remove element from the menu. 
+
 You have 3 possibilities of menu entries : 
 
 ### Simple link 
@@ -34,3 +37,6 @@ Icons are coming from [FontAwesome](http://fontawesome.io/icons/)
 "type"		: "html", 
 "value"		: "<img src='https://assets.pokemon.com/assets/cms2-fr-fr/img/misc/gus/buttons/logo-pokemon-79x45.png' class='img-responsive'>"
 }`
+
+
+**Do not keep empty values in your menus array in variables.json**
