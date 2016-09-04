@@ -18,8 +18,12 @@ Also, this config will work with https://letsencrypt.org/!
 
 
 ## Install 
-
 - Clone the repo on your webdirectory or directly download it and upload it via FTP/sFTP
+
+#### Automatic interactive install
+- If on a linux machine simply run `./install.sh` and enter all the config parameters
+
+#### Manual install
 - Edit config.php with you database details
 - Rename "htaccess" to ".htaccess"
 - In case you are under Ubuntu 14 or 16 with apache2 add this to "/etc/apache2/sites-available/yoursite"
