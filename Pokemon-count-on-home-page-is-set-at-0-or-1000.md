@@ -17,8 +17,10 @@ Ubuntu/Debian
 `sudo dpkg-reconfigure tzdata` 
 
 Other distributions
-`cp /usr/share/zoneinfo/CONTINENT/CITY /etc/localtime`
-`ln -s /usr/share/zoneinfo/CONTINENT/CITY /etc/localtime`
+`
+cp /usr/share/zoneinfo/CONTINENT/CITY /etc/localtime
+ln -s /usr/share/zoneinfo/CONTINENT/CITY /etc/localtime
+`
 
 
 ## If you cannot modify server Timezone. 
