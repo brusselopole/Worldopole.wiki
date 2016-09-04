@@ -36,6 +36,7 @@ ln -s /usr/share/zoneinfo/CONTINENT/CITY /etc/localtime
 Please [configure MySQL](http://stackoverflow.com/questions/930900/how-to-set-time-zone-of-mysql)
 
 
-## If you cannot modify server Timezone. 
+## If you cannot modify server or MySQL Timezone. 
 
+First you can run Worldopole **if and only if** your server AND MySQL have the same Timezone. 
 You'll need to configure your variables.json timezone and time_interval regarding your host Timezone, not your. 
