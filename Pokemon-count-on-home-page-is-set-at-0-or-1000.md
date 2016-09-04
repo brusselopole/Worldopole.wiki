@@ -9,6 +9,12 @@ First check if your server have the same TimeZone as you.
 You can do it on an SSH terminal using the `date` command. 
 Your server should be running at the same TimeZone as you are. 
 
+If the server is running at the same timezone as you connect to MySQL (SSH or PhpMyAdmin) and run following commands 
+
+`SELECT NOW(),CURDATE(),CURTIME();`
+
+The NOW() value should be on the same Timezone as you. 
+
 ## Your server is on a different Timezone. 
 
 If you can configure your server, please use 
@@ -24,6 +30,10 @@ Other distributions
 cp /usr/share/zoneinfo/CONTINENT/CITY /etc/localtime
 ln -s /usr/share/zoneinfo/CONTINENT/CITY /etc/localtime
 `
+
+## Your MySQL server is on a different Timezone 
+
+Please [configure MySQL](http://stackoverflow.com/questions/930900/how-to-set-time-zone-of-mysql)
 
 
 ## If you cannot modify server Timezone. 
