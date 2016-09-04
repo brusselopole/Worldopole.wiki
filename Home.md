@@ -9,3 +9,10 @@ Welcome to the Worldopole wiki!
 - [Add page](https://github.com/brusselopole/Worldopole/wiki/Adding-page-to-your-project)
 
 - [Project file structure](https://github.com/brusselopole/Worldopole/wiki/Project-structure)
+
+
+
+### Frequent questions and bug 
+
+- [There's too much Pokémon in the Right Now section](https://github.com/brusselopole/Worldopole/wiki/Pokemon-count-on-home-page-is-set-at-0-or-1000)
+- [There's not enought Pokémon in the Right Now section](https://github.com/brusselopole/Worldopole/wiki/Pokemon-count-on-home-page-is-set-at-0-or-1000)
