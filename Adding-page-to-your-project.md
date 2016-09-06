@@ -12,15 +12,15 @@ The page must be named following this convention :
 
 As Worldpage is based on Bootstrap, you must start your page by a row. 
 
-`<div class="row">
-<div class="row">	
+
+`<div class="row">	
 	<div class="col-md-12">
 		
 		<h1>Content</h1>
 		<p>Here comes your content</p>
 		
 	</div>
-</div>
+
 </div>`
 
 At this moment, you can access to your page using the page GET param. 
