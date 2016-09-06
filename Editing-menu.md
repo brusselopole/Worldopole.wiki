@@ -18,8 +18,8 @@ You have 3 possibilities of menu entries :
 "icon"			: "fa-map-marker"
 }`
 
-if you don't want to use a translated string you can replace "locale" by "text" 
-Icons are coming from [FontAwesome](http://fontawesome.io/icons/) 
+* If you don't want to use a translated string you can replace "locale" by "text" 
+* Icons are coming from [FontAwesome](http://fontawesome.io/icons/) 
 
 
 ### External link 
