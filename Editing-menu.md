@@ -9,7 +9,7 @@ You can add or remove element from the menu.
 
 You have 3 possibilities of menu entries : 
 
-### Simple link 
+### Internal link 
 
 `{
 "type"			: "link",
@@ -20,6 +20,7 @@ You have 3 possibilities of menu entries :
 
 * If you don't want to use a translated string you can replace "locale" by "text" 
 * Icons are coming from [FontAwesome](http://fontawesome.io/icons/) 
+* Friendly URLs must be called without the leading / ( Learn (how to add page)[https://github.com/brusselopole/Worldopole/wiki/Adding-page-to-your-project] ) 
 
 
 ### External link 
