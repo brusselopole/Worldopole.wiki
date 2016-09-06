@@ -17,5 +17,5 @@ So you are able to scan gyms and pokestops for a much larger area with less acco
 
 Run it like this:
 ```
-python runserver-py -sn Gymscanner -np -ns -sd 30 -gi -mf 100 -ari 300 -l "XX.XX,XX.XX" -st XX -a ptc -u XXXX -p XXXX
+python runserver.py -sn Gymscanner -np -ns -sd 30 -gi -mf 100 -ari 300 -l "XX.XX,XX.XX" -st XX -a ptc -u XXXX -p XXXX
 ```
