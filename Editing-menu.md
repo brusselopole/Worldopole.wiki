@@ -38,5 +38,4 @@ Icons are coming from [FontAwesome](http://fontawesome.io/icons/)
 "value"		: "<img src='https://assets.pokemon.com/assets/cms2-fr-fr/img/misc/gus/buttons/logo-pokemon-79x45.png' class='img-responsive'>"
 }`
 
-
-**Do not keep empty values in your menus array in variables.json**
+**WARNING** : You must use simple quote ( ' ) in HTML no double quote ( " ) 
