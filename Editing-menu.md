@@ -20,7 +20,7 @@ You have 3 possibilities of menu entries :
 
 * If you don't want to use a translated string you can replace "locale" by "text" 
 * Icons are coming from [FontAwesome](http://fontawesome.io/icons/) 
-* Friendly URLs must be called without the leading / ( Learn (how to add page)[https://github.com/brusselopole/Worldopole/wiki/Adding-page-to-your-project] ) 
+* Friendly URLs must be called without the leading / ( see [How to create pages](https://github.com/brusselopole/Worldopole/wiki/Adding-page-to-your-project) ) 
 
 
 ### External link 
