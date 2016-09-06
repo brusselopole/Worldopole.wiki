@@ -1,4 +1,3 @@
-# Activate trainer level graph
 To activate the trainer level graph in gym page you have to add `-gi` to your PokemonGo-Map worker:
 ```
 python runserver.py -gi
