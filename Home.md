@@ -6,6 +6,8 @@ Welcome to the Worldopole wiki!
 
 - [Add Dashboard page](https://github.com/brusselopole/Worldopole/wiki/Add-Dashboard-page-to-your-site)
 
+- [Activate trainer level graph](https://github.com/brusselopole/Worldopole/wiki/Activate-trainer-level-graph)
+
 - [Add page](https://github.com/brusselopole/Worldopole/wiki/Adding-page-to-your-project)
 
 - [Project file structure](https://github.com/brusselopole/Worldopole/wiki/Project-structure)
