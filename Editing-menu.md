@@ -31,6 +31,8 @@ You have 3 possibilities of menu entries :
 "icon"			: "fa-facebook-square"
 }`
 
+* External links must have the protocol specified ( http(s):// )  
+
 ### HTML content 
 
 `{
@@ -38,4 +40,5 @@ You have 3 possibilities of menu entries :
 "value"		: "<img src='https://assets.pokemon.com/assets/cms2-fr-fr/img/misc/gus/buttons/logo-pokemon-79x45.png' class='img-responsive'>"
 }`
 
-**WARNING** : You must use simple quote ( ' ) in HTML no double quote ( " ) 
+* **You must use simple quote ( ' ) in HTML no double quote ( " )**
+ 
