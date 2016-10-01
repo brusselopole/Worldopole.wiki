@@ -10,6 +10,8 @@
 - $ sudo apt-get install apache2 apache2-doc apache2-utils
 - $ sudo a2dismod mpm_event && sudo a2enmod mpm_prefork
 - $ sudo a2enmod rewrite
+- $ sudo a2enmod deflate
+- $ sudo a2enmod filter
 - $ sudo service apache2 restart
 - $ sudo nano /etc/apache2/sites-enabled/mysite.conf
 - Remove everything and paste this and configure it for your environment: http://pastebin.com/raw/4gCE1nHw ! This will make your file work with the httaccess we provide under http and https, also if you are running MAP on the same server will move the map under yourdomain.xyz/go/.
