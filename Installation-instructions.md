@@ -21,6 +21,7 @@ Also, this config will work with https://letsencrypt.org/!
 
 ## Install 
 - Clone the repo on your webdirectory or directly download it and upload it via FTP/sFTP
+- Apache user needs read/write access for core/json/ & install/
 
 #### Automatic interactive install
 - If on a linux machine simply run `chmod u+x install.sh; ./install.sh` and enter all the config parameters
@@ -34,7 +35,7 @@ Also, this config will work with https://letsencrypt.org/!
 - Go to the URL of your directory 
 
 ### In case of problem 
-Check /core/json/ & /install/ folders permissions. Apache user must be able to read and write files in it. 
+Check core/json/ & install/ folders permissions. Apache user must be able to read and write files in it. 
 
 **YOU MUST KEEP "en" : true IN variables.json FILE.** 
 **You can add or remove others languague following other existing language example.** 
