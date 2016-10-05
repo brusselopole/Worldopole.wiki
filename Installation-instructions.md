@@ -24,7 +24,7 @@ Also, this config will work with https://letsencrypt.org/!
 - Apache user needs read/write access for core/json/ & install/
 
 #### Automatic interactive install
-- If on a linux machine simply run `chmod u+x install.sh; ./install.sh` and enter all the config parameters
+- If on a linux machine simply run `bash install.sh` and enter all the config parameters
 
 #### Manual install
 - Edit config.php with you database details
