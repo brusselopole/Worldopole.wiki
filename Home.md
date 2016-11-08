@@ -10,6 +10,8 @@ Welcome to the Worldopole wiki!
 
 - [Add page](https://github.com/brusselopole/Worldopole/wiki/Adding-page-to-your-project)
 
+- [Add Google Analytics tracking](https://github.com/brusselopole/Worldopole/wiki/Add-Google-Analytics-tracking)
+
 - [Project file structure](https://github.com/brusselopole/Worldopole/wiki/Project-structure)
 
 
