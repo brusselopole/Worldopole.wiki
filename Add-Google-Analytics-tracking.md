@@ -1,3 +1,3 @@
-To add Google Analytics tracking just create a analyticstracking.php with <script>...</script> and place it in the web root folder next to index.php.
+To add Google Analytics tracking to your page just create a `analyticstracking.php` file with `<script>...</script>` content and place it in the web root folder next to index.php.
 
 That's it.
