@@ -1,4 +1,4 @@
-To activate the trainer level graph in gym page you have to add `-gi` to your PokemonGo-Map worker:
+To activate the trainer page and the trainer level graph in gym page you have to add `-gi` to your PokemonGo-Map worker:
 ```
 python runserver.py -gi
 ```
@@ -17,5 +17,5 @@ So you are able to scan gyms and pokestops for a much larger area with less acco
 
 Run it like this:
 ```
-python runserver.py -sn Gymscanner -np -ns -sd 30 -gi -mf 100 -l "XX.XX,XX.XX" -st XX -a ptc -u XXXX -p XXXX
+python runserver.py -sn Gymscanner -np -ns -sd 30 -gi -l "XX.XX,XX.XX" -st XX -a ptc -u XXXX -p XXXX
 ```
