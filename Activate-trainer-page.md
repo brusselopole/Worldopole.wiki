@@ -1,4 +1,4 @@
-To activate the trainer page and the trainer level graph in gym page you have to add `-gi` to your PokemonGo-Map worker:
+To activate the trainer page you have to add `-gi` to your PokemonGo-Map worker:
 ```
 python runserver.py -gi
 ```
@@ -7,12 +7,12 @@ python runserver.py -gi
 gym-info: true            # enables detailed gym info collection (default false)
 ```
 
-### Dedicated gym/pokestop worker
+### Better: Dedicated gym/pokestop worker
 You can also run a special gym/pokestop worker because the range for gyms/pokestops is 900m instead of 70m (for pokemon).
 This means PokemonGo-Map with -np (no pokemon) option will scan every 900m instead of every 70m.
-So you are able to scan gyms and pokestops for a much larger area with less accounts.
+So you are able to scan gyms and pokestops for a way larger area with way less accounts.
 
-* Note: You shouldn't go lower than -sd 30 (scan delay) because with 900m step distance accounts would teleport too much with lower scan delays.
+* Note: You don't have to care about speed limit. Gyms are shown even if you go too fast.
 * Note: Be careful the area for the same -st (step limit) is way larger because of the 900m distance.
 
 Run it like this:
