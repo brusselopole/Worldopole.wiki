@@ -1,6 +1,6 @@
 Welcome to the Worldopole wiki!
 - [Install](https://github.com/brusselopole/Worldopole/wiki/Installation-instructions)
-- [Activate trainer level graph](https://github.com/brusselopole/Worldopole/wiki/Activate-trainer-page)
+- [Activate trainer page](https://github.com/brusselopole/Worldopole/wiki/Activate-trainer-page)
 - [Add Dashboard page](https://github.com/brusselopole/Worldopole/wiki/Add-Dashboard-page-to-your-site)
 - [Add page](https://github.com/brusselopole/Worldopole/wiki/Adding-page-to-your-project)
 - [Add Google Analytics tracking](https://github.com/brusselopole/Worldopole/wiki/Add-Google-Analytics-tracking)
