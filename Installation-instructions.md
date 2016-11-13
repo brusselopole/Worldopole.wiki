@@ -3,7 +3,7 @@
 - PHP5+
 - Apache2
 - Mod_Rewrite (htaccess)
-- Existing PokemonGo-Map Mysql database
+- Existing PokemonGo-Map MySQL database
 
 ## Installing Apache2
 - $ sudo apt-get update && sudo apt-get upgrade
