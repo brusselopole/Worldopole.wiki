@@ -19,3 +19,5 @@ Run it like this:
 ```
 python runserver.py -sn Gymscanner -np -ns -sd 30 -gi -l "XX.XX,XX.XX" -st XX -a ptc -u XXXX -p XXXX
 ```
+
+For all your other workers you should disable gym and pokestop scanning with `-ng -nk` now.
