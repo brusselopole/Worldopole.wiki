@@ -5,6 +5,7 @@ Welcome to the Worldopole wiki!
 - [Add page](https://github.com/brusselopole/Worldopole/wiki/Adding-page-to-your-project)
 - [Add Google Analytics tracking](https://github.com/brusselopole/Worldopole/wiki/Add-Google-Analytics-tracking)
 - [Edit Menu](https://github.com/brusselopole/Worldopole/wiki/Editing-menu)
+- [Help to translate](https://github.com/brusselopole/Worldopole/wiki/Help-to-translate)
 - [Project file structure](https://github.com/brusselopole/Worldopole/wiki/Project-structure)
 
 ### Frequent questions and bug 
