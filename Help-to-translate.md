@@ -5,4 +5,5 @@ All you have to do is:
 1. Create a new directory with your language code in `core/json/locales/`
 2. Copy the two files `core/json/locales/EN/{translations,pokes}.json` to your new directory
 3. Translate all key-value pairs
-4. Submit a pull request :+1: 
+4. Do tests with your installation
+5. Submit a pull request :+1: 
