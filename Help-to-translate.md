@@ -7,3 +7,5 @@ All you have to do is:
 3. Translate all key-value pairs
 4. Do tests with your installation
 5. Submit a pull request :+1: 
+
+Thank you!
