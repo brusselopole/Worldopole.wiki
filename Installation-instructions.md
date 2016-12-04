@@ -1,5 +1,4 @@
 # Requirements
-
 - PHP5+
 - Apache2
 - Mod_Rewrite (htaccess)
@@ -19,7 +18,6 @@
 Also, this config will work with https://letsencrypt.org/! 
 - LetsEncrypt.org guide: https://certbot.eff.org/#ubuntutrusty-apache
 
-
 ## Install 
 - Clone the repo on your webdirectory or directly download it and upload it via FTP/sFTP
 - Apache user needs read/write access for core/json/ & install/
@@ -32,11 +30,8 @@ Also, this config will work with https://letsencrypt.org/!
 - Rename "htaccess" to ".htaccess"
 - In case you are under Ubuntu 14 or 16 with apache2 add this to "/etc/apache2/sites-available/yoursite"
 - http://pastebin.com/y1GSNvsc otherways SEO Friendly URLS might not work.
-- Edit "core/json/variables.json" to change Your site name,Description,City, GMaps API Key, Time interval and few other settings.
+- Copy `core/json/variables.examples.json` to `core/json/variables.json` to change Your site name,Description,City, GMaps API Key, Time interval and few other settings.
 - Go to the URL of your directory 
 
 ### In case of problem 
 Check core/json/ & install/ folders permissions. Apache user must be able to read and write files in it. 
-
-**YOU MUST KEEP "en" : true IN variables.json FILE.** 
-**You can add or remove others languague following other existing language example.** 
