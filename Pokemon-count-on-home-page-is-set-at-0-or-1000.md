@@ -39,4 +39,4 @@ Please [configure MySQL](http://stackoverflow.com/questions/930900/how-to-set-ti
 ## If you cannot modify server or MySQL Timezone. 
 
 First you can run Worldopole **if and only if** your server AND MySQL have the same Timezone. 
-You'll need to configure your variables.json timezone and time_interval regarding your host Timezone, not your. 
+You'll need to configure your variables.json timezone regarding your host Timezone, not yours. 
