@@ -1,8 +1,8 @@
 # Requirements
-- PHP5+
-- Apache2
-- Mod_Rewrite (htaccess)
-- Existing PokemonGo-Map MySQL database
+- PHP 5.4+
+- Apache 2.4+
+ - Apache modules (see below)
+- Existing [PokemonGo-Map](https://github.com/PokemonGoMap/PokemonGo-Map) **MySQL** database
 
 ## Installing Apache2
 - $ sudo apt-get update && sudo apt-get upgrade
