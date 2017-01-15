@@ -3,7 +3,7 @@ Welcome to the Worldopole wiki!
 - [Activate trainer page](https://github.com/brusselopole/Worldopole/wiki/Activate-trainer-page)
 - [Add Dashboard page](https://github.com/brusselopole/Worldopole/wiki/Add-Dashboard-page-to-your-site)
 - [Enable captcha support](https://github.com/brusselopole/Worldopole/wiki/Enable-captcha-support)
-- [Add page](https://github.com/brusselopole/Worldopole/wiki/Adding-page-to-your-project)
+- [Add custom page](https://github.com/brusselopole/Worldopole/wiki/Adding-custom-page-to-your-project)
 - [Add Google Analytics tracking](https://github.com/brusselopole/Worldopole/wiki/Add-Google-Analytics-tracking)
 - [Edit Menu](https://github.com/brusselopole/Worldopole/wiki/Editing-menu)
 - [Help to translate](https://github.com/brusselopole/Worldopole/wiki/Help-to-translate)
