@@ -3,11 +3,11 @@ There is support for 2 different ways to show a captcha graph:
 1. Search PokemonGo-Map `workerstatus` DB for accounts which triggered a captcha
 2. Use 2captcha API to get amount of solved captchas
 
-## 1. Enable captcha support
+## 1. Enable general captcha support
 First edit your variable.json to activate captcha graph on Dashbord ( `"captcha_support" : true` )
 This entry will add the captcha graph and will query the database when cron run to see how many accounts are stuck behind captchas. 
 
-## 2. Enable 2captcha support
+## 2. Enable 2captcha API support
 First of all do step 1.
 If you use 2captcha API you need to activate captchas and set your API key in /core/json/variable.secret.json by setting `"captcha_key" : "Your2CaptchaAPIKey"`
 
