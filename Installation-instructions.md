@@ -22,13 +22,13 @@ Also, this config will work with https://letsencrypt.org/!
 
 ## Install 
 - Clone the repo on your webdirectory or directly download it and upload it via FTP/sFTP
-- Apache user needs read/write access for core/json/ & install/
+- Apache user needs read/write access for `core/json/` & `install/`
 
 #### Automatic interactive install
 - If on a linux machine simply run `sudo bash install.sh` and enter all the config parameters
 
 #### Manual install
-- Edit config.php with you database details
+- Copy `config.example.php` to `config.php` and add your database credentials
 - Copy `htaccess` to `.htaccess`
 - In case you are under Ubuntu 14 or 16 with apache2 add this to "/etc/apache2/sites-available/yoursite"
 - http://pastebin.com/y1GSNvsc otherways SEO Friendly URLS might not work.
