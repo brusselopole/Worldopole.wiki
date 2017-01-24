@@ -5,17 +5,17 @@
 - Existing [PokemonGo-Map](https://github.com/PokemonGoMap/PokemonGo-Map) **MySQL** database
 
 ## Installing Apache2
-- $ sudo apt-get update && sudo apt-get upgrade
-- $ sudo apt-get install apache2 apache2-doc apache2-utils
-- $ sudo a2dismod mpm_event && sudo a2enmod mpm_prefork
-- $ sudo a2enmod rewrite
-- $ sudo a2enmod deflate
-- $ sudo a2enmod filter
-- $ sudo a2enmod headers
-- $ sudo a2enmod proxy
-- $ sudo a2enmod proxy_http
-- $ sudo service apache2 restart
-- $ sudo nano /etc/apache2/sites-enabled/mysite.conf
+- `sudo apt-get update && sudo apt-get upgrade`
+- `sudo apt-get install apache2 apache2-doc apache2-utils`
+- `sudo a2dismod mpm_event && sudo a2enmod mpm_prefork`
+- `sudo a2enmod rewrite`
+- `sudo a2enmod deflate`
+- `sudo a2enmod filter`
+- `sudo a2enmod headers`
+- `sudo a2enmod proxy`
+- `sudo a2enmod proxy_http`
+- `sudo service apache2 restart`
+- `sudo nano /etc/apache2/sites-enabled/mysite.conf`
 - Remove everything and paste this and configure it for your environment: http://pastebin.com/raw/4gCE1nHw ! This will make your file work with the httaccess we provide under http and https, also if you are running MAP on the same server will move the map under yourdomain.xyz/go/.
 Also, this config will work with https://letsencrypt.org/! 
 - LetsEncrypt.org guide: https://certbot.eff.org/#ubuntutrusty-apache
@@ -25,7 +25,7 @@ Also, this config will work with https://letsencrypt.org/!
 - Apache user needs read/write access for core/json/ & install/
 
 #### Automatic interactive install
-- If on a linux machine simply run `bash install.sh` and enter all the config parameters
+- If on a linux machine simply run `sudo bash install.sh` and enter all the config parameters
 
 #### Manual install
 - Edit config.php with you database details
