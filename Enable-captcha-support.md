@@ -9,6 +9,7 @@ This entry will add the captcha graph and will query the database when cron run 
 
 ## 2. Enable 2captcha API support
 First of all do step 1.
+Then you have to install and enable `php-curl`. The package is called `php5-curl` or `php7-curl`.
 If you use 2captcha API you need to activate captchas and set your API key in /core/json/variable.secret.json by setting `"captcha_key" : "Your2CaptchaAPIKey"`
 
 **BE SURE TO PROTECT THIS FILE FROM OUTSIDE !!! (.htaccess or any other solution. We provide a .htaccess for Apache 2.4+)**
