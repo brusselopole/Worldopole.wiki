@@ -5,6 +5,7 @@ Welcome to the Worldopole wiki!
 - [Enable captcha support](https://github.com/brusselopole/Worldopole/wiki/Enable-captcha-support)
 - [Add custom page](https://github.com/brusselopole/Worldopole/wiki/Adding-custom-page-to-your-project)
 - [Add Google Analytics tracking](https://github.com/brusselopole/Worldopole/wiki/Add-Google-Analytics-tracking)
+- [Change Pokémon Images](https://github.com/brusselopole/Worldopole/wiki/Change-Pokemon-Images)
 - [Edit Menu](https://github.com/brusselopole/Worldopole/wiki/Editing-menu)
 - [Help to translate](https://github.com/brusselopole/Worldopole/wiki/Help-to-translate)
 - [Project file structure](https://github.com/brusselopole/Worldopole/wiki/Project-structure)
