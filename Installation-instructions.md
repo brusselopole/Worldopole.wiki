@@ -8,7 +8,7 @@
 - `sudo apt-get update && sudo apt-get upgrade`
 - `sudo apt-get install apache2 apache2-doc apache2-utils`
 - `sudo a2dismod mpm_event && sudo a2enmod mpm_prefork`
- - _Note: You can Apache Event MPM with php-fpm as well_
+ - _Note: You can use Apache Event MPM with php-fpm as well_
 - `sudo a2enmod rewrite`
 - `sudo a2enmod deflate`
 - `sudo a2enmod filter`
