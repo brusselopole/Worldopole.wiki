@@ -1,6 +1,6 @@
 ## Requirements 
 
-* Cron or systemd needs to be available at your host
+* Cron or systemd need to be available at your host
 
 
 ## Add the dashboard page to your variables.json file
