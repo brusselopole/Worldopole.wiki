@@ -14,5 +14,5 @@ Thank you!
 
 Tip: Search for missing translation string with the following command
 ```bash
-cd core/json/locales; for i in */translations.json; do echo; echo "### Language: ${i%/*}"; missing=$(awk '{print $1}' EN/translations.json $i | sort | uniq -u); echo "### Missing: $(echo "$missing" | wc -l)"; echo "$missing"; done;
+cd core/json/locales; for i in */translations.json; do echo; echo "### Language: ${i%/*}"; missing=$(awk '{print $1}' EN/translations.json $i | sort | uniq -u); echo "### Missing: $(echo "$missing" | wc -l)"; echo "$missing"; done
 ```
