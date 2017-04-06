@@ -11,3 +11,8 @@ All you have to do is:
 _Note: You don't have to translate everything. Partial translations will work as well._
 
 Thank you!
+
+Tip: Search for missing translation string with the following command
+```bash
+cd core/json/locales; for i in */translations.json; do echo; echo "### Language: ${i%/*}"; missing=$(awk '{print $1}' EN/translations.json $i | sort | uniq -u); echo "### Missing: $(echo "$missing" | wc -l)"; echo "$missing"; done;
+```
