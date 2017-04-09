@@ -5,6 +5,7 @@
 - Existing [RocketMap](https://github.com/RocketMap/RocketMap) (previously PokemonGo-Map) **MySQL** database
 
 ## Installing Apache2
+> For Nginx see: https://github.com/brusselopole/Worldopole/issues/179
 - `sudo apt-get update && sudo apt-get upgrade`
 - `sudo apt-get install apache2 apache2-doc apache2-utils`
 - `sudo a2dismod mpm_event && sudo a2enmod mpm_prefork`
