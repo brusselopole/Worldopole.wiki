@@ -71,9 +71,10 @@ Persistent=true
 WantedBy=timers.target
 ```
 
-After the service and timer have been created, you just need to enable your timer to make sure it's executed every 15 minutes:
+After the service and timer have been created, you just need to enable and start your timer to make sure it's executed every 15 minutes:
 
 `systemctl enable worldopole-dashboard.timer`
+`systemctl start worldopole-dashboard.timer`
 
 To verify that it's working correctly, you can show the list of currently active systemd timers:
 
