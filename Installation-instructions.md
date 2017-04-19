@@ -22,14 +22,14 @@
 Also, this config will work with https://letsencrypt.org/! 
 - LetsEncrypt.org guide: https://certbot.eff.org/#ubuntutrusty-apache
 
-## Install 
+# Install 
 - Clone the repo on your webdirectory or directly download it and upload it via FTP/sFTP
 - Apache user needs read/write access for `core/json/` & `install/`
 
-#### Automatic interactive install
+### Automatic interactive install
 - If on a linux machine simply run `sudo bash install.sh` and enter all the config parameters
 
-#### Manual install
+### Manual install
 - Copy `config.example.php` to `config.php` and add your database credentials
 - Copy `htaccess` to `.htaccess`
 - In case you are under Ubuntu 14 or 16 with apache2 add this to "/etc/apache2/sites-available/yoursite"
@@ -37,8 +37,11 @@ Also, this config will work with https://letsencrypt.org/!
 - Copy `core/json/variables.examples.json` to `core/json/variables.json` to change Your site name, Description, City, GMaps API Key, Time zone and few other settings.
 - Go to the URL of your directory 
 
+### Activate the Dashboard
+see: https://github.com/brusselopole/Worldopole/wiki/Add-Dashboard-page-to-your-site
+
 ### In case of problem 
 Check `core/json/` & `install/` folders permissions. Apache user must be able to read and write files in it.
 
-### Git tip
+## Git tip
 Run `git update-index --assume-unchanged core/json/pokedex.rarity.json` to disable tracking of rarity file because it's updated dynamically via cron.
