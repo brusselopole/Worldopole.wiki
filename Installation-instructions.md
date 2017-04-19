@@ -38,4 +38,7 @@ Also, this config will work with https://letsencrypt.org/!
 - Go to the URL of your directory 
 
 ### In case of problem 
-Check `core/json/` & `install/` folders permissions. Apache user must be able to read and write files in it. 
+Check `core/json/` & `install/` folders permissions. Apache user must be able to read and write files in it.
+
+### Git tip
+Run `git update-index --assume-unchanged core/json/pokedex.rarity.json` to disable tracking of rarity file because it's updated dynamically via cron.
