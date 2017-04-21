@@ -12,7 +12,7 @@ So you'll need to add an extra value in the menu array:
 		{
 			"type"		:	"link",
 			"href"		:	"dashboard",
-			"locale"	:	"Dashboard",
+			"text"	:	"Dashboard",
 			"icon"		:	"fa-area-chart"
 		}
 ```
