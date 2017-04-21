@@ -1,6 +1,7 @@
 ## Requirements 
 
 * Cron or systemd need to be available at your host
+* Alternatively you can use an online service such as https://cron-job.org or https://www.setcronjob.com and execute `https://yoursite.com/core/cron/crontabs.include.php` every 15 minutes.
 
 
 ## Add the dashboard page to your variables.json file
