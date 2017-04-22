@@ -24,7 +24,7 @@ Also, this config will work with https://letsencrypt.org/!
 
 # Install 
 - Clone the repo on your webdirectory or directly download it and upload it via FTP/sFTP
-- Apache user needs read/write access for `core/json/` & `install/`
+- Apache user needs **read/write** access for `core/json/` & `install/`
 
 ### Automatic interactive install
 - If on a linux machine simply run `sudo bash install.sh` and enter all the config parameters
