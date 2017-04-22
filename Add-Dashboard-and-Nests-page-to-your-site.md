@@ -31,7 +31,9 @@ Those files will be added to the core/json/ directory so ensure your crontab use
 
 Now configure your crontabs:
 
-`crontab -e`
+_Note: It is recommended to do this with sudo because root will always have write access to the directory. Alternatively you can use your Webserver user._
+
+`sudo crontab -e`
 
 Add this line at the bottom:
 
@@ -89,4 +91,4 @@ Fri 2017-03-31 18:00:00 CEST  56s left     Fri 2017-03-31 17:45:05 CEST  13min a
 
 ## Check out your new dashboard
 
-At the top of your Worldopole site, there should now be an additional menu item called Dashboard. Wait for 30 minutes (because there need to be two data points to display the graphs) or just run the crontabs.include.php twice and you should see the graphs being filled with some data.
+At the top of your Worldopole site, there should now be an additional menu item called Dashboard. Wait for 30 minutes (because there need to be two data points to display the graphs) or just run `sudo php core/cron/crontabs.include.php` twice and you should see the graphs being filled with some data.
