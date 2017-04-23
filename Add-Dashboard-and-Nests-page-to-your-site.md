@@ -91,4 +91,4 @@ Fri 2017-03-31 18:00:00 CEST  56s left     Fri 2017-03-31 17:45:05 CEST  13min a
 
 ## Check out your new dashboard and nests page
 
-At the top of your Worldopole site, there should now be an additional menu item called Dashboard. Wait for 30 minutes (because there need to be two data points to display the graphs) or just run `sudo php core/cron/crontabs.include.php` twice and you should see the graphs being filled with some data.
+At the top of your Worldopole site, there should now be an additional menu item called Dashboard. Wait for 30 minutes (because there need to be two data points to display the graphs) or just run `php core/cron/crontabs.include.php` twice and you should see the graphs being filled with some data.
