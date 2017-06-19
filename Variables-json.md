@@ -28,3 +28,29 @@ homewidget Discord example
 
 
 system
+
+- **map_center_lat** `latitude of your city center`
+- **map_center_long** `longitude of your city center`
+- **zoom_level** `Zoom level of maps on you Worldopole site`
+- **GMaps_Key** `Google maps API`
+- **timezone** `Time zone of your city if you don't know find it here http://www.zeitverschiebung.net/en/continent/eu `
+- **max_pokemon** `till now is in game 251 pokemons`
+- **nest_exclude_pokemon** `pokemons numbers which will be excldue from nest page : 13 weedle 16 pigdey and etc`
+- **pokeimg_suffix** ` images on your Worldopole page default > _flat.png  i'musing  _go.png`
+- **recents_show_iv** `if you are enc pokemons CP and IV used false , default > true`
+- **recents_filter** `default > true` 
+- **recents_filter_rating** `default > 8`
+- **recents_filter_rarity** `default > 0.01`
+- **only_lured_pokestops** `default > false    , i'm using true, so in pokestop page i see only lured stops`
+- **captcha_support** `default > false`
+- **iv_numbers** `default > false`
+- **forced_lang** `language which you want to force to user on page`
+- **default_lang** `default > en`
+
+
+menu
+
+- **type**
+- **href**
+- **text** 
+- **icon**
