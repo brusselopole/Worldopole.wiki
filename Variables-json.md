@@ -43,7 +43,7 @@ system
 - **recents_filter_rarity** `default > 0.01`
 - **only_lured_pokestops** `default > false    , i'm using true, so in pokestop page i see only lured stops`
 - **captcha_support** `default > false`
-- **iv_numbers** `default > false`
+- **iv_numbers** `default > false you will see under pokemon also number number of STATs ` 
 - **forced_lang** `language which you want to force to user on page`
 - **default_lang** `default > en`
 
