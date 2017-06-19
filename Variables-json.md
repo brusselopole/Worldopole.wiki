@@ -37,7 +37,7 @@ system
 - **max_pokemon** `till now is in game 251 pokemons`
 - **nest_exclude_pokemon** `pokemons numbers which will be excldue from nest page : 13 weedle 16 pigdey and etc`
 - **pokeimg_suffix** ` images on your Worldopole page default > _flat.png  i'musing  _go.png` https://github.com/brusselopole/Worldopole/wiki/Change-Pokemon-Images
-- **recents_show_iv** `if you are enc pokemons CP and IV used false , default > true`
+- **recents_show_iv** `if you aren't enc pokemons CP and IV used false , default > true`
 - **recents_filter** `default > true` 
 - **recents_filter_rating** `default > 8`
 - **recents_filter_rarity** `default > 0.01`
