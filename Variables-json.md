@@ -36,7 +36,7 @@ system
 - **timezone** `Time zone of your city if you don't know find it here http://www.zeitverschiebung.net/en/continent/eu `
 - **max_pokemon** `till now is in game 251 pokemons`
 - **nest_exclude_pokemon** `pokemons numbers which will be excldue from nest page : 13 weedle 16 pigdey and etc`
-- **pokeimg_suffix** ` images on your Worldopole page default > _flat.png  i'musing  _go.png`
+- **pokeimg_suffix** ` images on your Worldopole page default > _flat.png  i'musing  _go.png` https://github.com/brusselopole/Worldopole/wiki/Change-Pokemon-Images
 - **recents_show_iv** `if you are enc pokemons CP and IV used false , default > true`
 - **recents_filter** `default > true` 
 - **recents_filter_rating** `default > 8`
@@ -50,7 +50,17 @@ system
 
 menu
 
-- **type**
-- **href**
-- **text** 
-- **icon**
+- **type** `link`
+- **href** `pokemon`
+- **text** `NAV_POKEDEX`
+- **icon** `fa-calculator` Icons are coming from http://fontawesome.io/icons/
+
+For editing menu more info : \
+https://github.com/brusselopole/Worldopole/wiki/Editing-menu
+
+
+Add Dashboard and Nests page to your site : \
+https://github.com/brusselopole/Worldopole/wiki/Add-Dashboard-and-Nests-page-to-your-site
+
+You can also add some personal page : \
+https://github.com/brusselopole/Worldopole/wiki/Adding-custom-page-to-your-project
