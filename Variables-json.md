@@ -20,10 +20,10 @@ i was using this home widget to use it for discord not FB
 
 homewidget Discord example 
 
-> 		"url"			:	"https://discord.gg/", #invitation ID link from discord
-> 		"image"			:	"core/img/smartphone.png",#i used the same image
-> 		"image_alt"		:	"Pridaj sa na Discord", #alt name to image for browsers
-> 		"text"			:	"<big>Join our</big><br>Discord" #text under image
+> 		"url"			:	"https://discord.gg/", `invitation ID link from discord`
+> 		"image"			:	"core/img/smartphone.png", `i used the same image`
+> 		"image_alt"		:	"Pridaj sa na Discord", `alt name to image for browsers`
+> 		"text"			:	"<big>Join our</big><br>Discord" `text under image`
 
 
 
