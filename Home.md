@@ -9,6 +9,7 @@ Welcome to the Worldopole wiki!
 - [Edit Menu](https://github.com/brusselopole/Worldopole/wiki/Editing-menu)
 - [Help to translate](https://github.com/brusselopole/Worldopole/wiki/Help-to-translate)
 - [Project file structure](https://github.com/brusselopole/Worldopole/wiki/Project-structure)
+- [core/json/variables.json](https://github.com/brusselopole/Worldopole/wiki/Variables-json)
 
 ### Frequent questions and bug 
 - [There are too much Pokémon in the Right Now section](https://github.com/brusselopole/Worldopole/wiki/Pokemon-count-on-home-page-is-set-at-0-or-1000)
