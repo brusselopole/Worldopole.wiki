@@ -20,10 +20,10 @@ i was using this home widget to use it for discord not FB
 
 homewidget Discord example 
 
-> 		"url"			:	"https://discord.gg/", `invitation ID link from discord`
-> 		"image"			:	"core/img/smartphone.png", `i used the same image`
-> 		"image_alt"		:	"Join our Discord", `alt name to image for browsers`
-> 		"text"			:	"<big>Join our</big><br>Discord" `text under image`
+> 		"url"		: "https://discord.gg/", 
+> 		"image"		: "core/img/smartphone.png", 
+> 		"image_alt"	: "Join our Discord", 
+> 		"text"		: "<big>Join our</big><br>Discord" 
 
 
 
@@ -36,7 +36,7 @@ system
 - **timezone** `Time zone of your city if you don't know find it here http://www.zeitverschiebung.net/en/continent/eu `
 - **max_pokemon** `till now is in game 251 pokemons`
 - **nest_exclude_pokemon** `pokemons numbers which will be excldue from nest page : 13 weedle 16 pigdey and etc`
-- **pokeimg_suffix** ` images on your Worldopole page default > _flat.png  i'musing  _go.png` https://github.com/brusselopole/Worldopole/wiki/Change-Pokemon-Images
+- **pokeimg_suffix** ` images on your Worldopole page default > _flat.png  i'musing  _go.png` \ https://github.com/brusselopole/Worldopole/wiki/Change-Pokemon-Images
 - **recents_show_iv** `if you are enc pokemons CP and IV used false , default > true`
 - **recents_filter** `default > true` 
 - **recents_filter_rating** `default > 8`
