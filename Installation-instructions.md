@@ -37,7 +37,7 @@ Also, this config will work with https://letsencrypt.org/!
 - Copy `core/json/variables.examples.json` to `core/json/variables.json` to change Your site name, Description, City, GMaps API Key, Time zone and few other settings.
 - Go to the URL of your directory 
 
-### Activate the Dashboard and Nests page
+### Activate the Pokédex, Dashboard and Nests page
 see: https://github.com/brusselopole/Worldopole/wiki/Add-Dashboard-and-Nests-page-to-your-site
 
 ### In case of problem 
