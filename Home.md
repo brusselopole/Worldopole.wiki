@@ -1,15 +1,15 @@
 Welcome to the Worldopole wiki!
 - [Install](https://github.com/brusselopole/Worldopole/wiki/Installation-instructions)
-- [Activate Trainer page](https://github.com/brusselopole/Worldopole/wiki/Activate-trainer-page)
+- [Activate Trainer Page](https://github.com/brusselopole/Worldopole/wiki/Activate-trainer-page)
 - [Add Dashboard and Nests page](https://github.com/brusselopole/Worldopole/wiki/Add-Dashboard-and-Nests-page-to-your-site)
-- [Enable captcha support](https://github.com/brusselopole/Worldopole/wiki/Enable-captcha-support)
+- [Enable Captcha Support](https://github.com/brusselopole/Worldopole/wiki/Enable-captcha-support)
 - [Enable Gym History Tracking](https://github.com/brusselopole/Worldopole/wiki/Enable-Gym-History-Tracking)
-- [Add Custom page](https://github.com/brusselopole/Worldopole/wiki/Adding-custom-page-to-your-project)
+- [Add Custom Page](https://github.com/brusselopole/Worldopole/wiki/Adding-custom-page-to-your-project)
 - [Add Google Analytics tracking](https://github.com/brusselopole/Worldopole/wiki/Add-Google-Analytics-tracking)
 - [Change Pokémon Images](https://github.com/brusselopole/Worldopole/wiki/Change-Pokemon-Images)
 - [Edit Menu](https://github.com/brusselopole/Worldopole/wiki/Editing-menu)
-- [Help to translate](https://github.com/brusselopole/Worldopole/wiki/Help-to-translate)
-- [Project file structure](https://github.com/brusselopole/Worldopole/wiki/Project-structure)
+- [Help to Translate](https://github.com/brusselopole/Worldopole/wiki/Help-to-translate)
+- [Project File Structure](https://github.com/brusselopole/Worldopole/wiki/Project-structure)
 - [core/json/variables.json](https://github.com/brusselopole/Worldopole/wiki/Variables-json)
 
 ### Frequent questions and bug 
