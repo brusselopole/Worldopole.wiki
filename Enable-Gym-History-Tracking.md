@@ -58,3 +58,9 @@ _Note: The scheduler is disabled by default, you can enable it by default in you
 ```
 SET GLOBAL event_scheduler = ON;
 ```
+
+### 5. Enable the page in .htaccess
+Add the following line to your .htaccess file (or something similar for nginx)
+```
+RewriteRule ^gymhistory$                index.php?page=gymhistory               [QSA,NC,L]
+```
