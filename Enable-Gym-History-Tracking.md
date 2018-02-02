@@ -1,7 +1,7 @@
 ## Gym History Tracking needs new SQL tables and events to work properly
 
 ### 1. Use the following SQL statement to create the new table:
-```
+```sql
 CREATE TABLE IF NOT EXISTS `gymhistory` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `gym_id` varchar(50) COLLATE utf8mb4_unicode_ci NOT NULL,
@@ -23,7 +23,7 @@ CREATE TABLE IF NOT EXISTS `gymhistory` (
 ```
 
 ### 2. Use the following SQL statement to fill the new table with initial data:
-```
+```sql
 INSERT INTO `gymhistory` (
   SELECT NULL, g.gym_id, g.team_id, g.guard_pokemon_id, g.total_cp, g.last_modified, g.last_modified as last_updated,
   (SELECT GROUP_CONCAT(DISTINCT pokemon_uid ORDER BY deployment_time SEPARATOR ',') FROM gymmember AS gm WHERE gm.gym_id = g.gym_id GROUP BY gym_id) AS pokemon_uids,
@@ -35,7 +35,7 @@ INSERT INTO `gymhistory` (
 ### 3. Use the following SQL statements to create the event to update the new table:
 _Please note the DELIMITER statements, they are necessary for the query to work!_
 
-```
+```sql
 DELIMITER //
 CREATE EVENT IF NOT EXISTS `gymhistory_update`
 ON SCHEDULE EVERY 15 SECOND
@@ -55,7 +55,7 @@ DELIMITER ;
 
 ### 4. Enable the event scheduler:
 _Note: The scheduler is disabled by default, you can enable it by default in your my.conf by stating `event_scheduler = ON` in the `[mysqld]` section._
-```
+```sql
 SET GLOBAL event_scheduler = ON;
 ```
 
