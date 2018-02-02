@@ -1,6 +1,6 @@
-# Gym History Tracking needs new SQL tables and events to work properly
+## Gym History Tracking needs new SQL tables and events to work properly
 
-## Use the following SQL statement to create the new table:
+### 1. Use the following SQL statement to create the new table:
 ```
 CREATE TABLE IF NOT EXISTS `gymhistory` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
@@ -22,7 +22,7 @@ CREATE TABLE IF NOT EXISTS `gymhistory` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 ```
 
-## Use the following SQL statement to fill the new table with initial data:
+### 2. Use the following SQL statement to fill the new table with initial data:
 ```
 INSERT INTO `gymhistory` (
   SELECT NULL, g.gym_id, g.team_id, g.guard_pokemon_id, g.total_cp, g.last_modified, g.last_modified as last_updated,
@@ -32,7 +32,7 @@ INSERT INTO `gymhistory` (
 );
 ```
 
-## Use the following SQL statements to create the event to update the new table:
+### 3. Use the following SQL statements to create the event to update the new table:
 _Please note the DELIMITER statements, they are necessary for the query to work!_
 
 ```
@@ -53,7 +53,7 @@ END
 DELIMITER ;
 ```
 
-## Enable the event scheduler:
+### 4. Enable the event scheduler:
 _Note: The scheduler is disabled by default, you can enable it by default in your my.conf by stating `event_scheduler = ON` in the `[mysqld]` section._
 ```
 SET GLOBAL event_scheduler = ON;
