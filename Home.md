@@ -3,7 +3,7 @@ Welcome to the Worldopole wiki!
 - [Activate Trainer page](https://github.com/brusselopole/Worldopole/wiki/Activate-trainer-page)
 - [Add Dashboard and Nests page](https://github.com/brusselopole/Worldopole/wiki/Add-Dashboard-and-Nests-page-to-your-site)
 - [Enable captcha support](https://github.com/brusselopole/Worldopole/wiki/Enable-captcha-support)
-- [Enable Gym History Tracking](https://github.com/brusselopole/Worldopole/wiki/Enable-gym-history-tracking)
+- [Enable Gym History Tracking](https://github.com/brusselopole/Worldopole/wiki/Enable-Gym-History-Tracking)
 - [Add Custom page](https://github.com/brusselopole/Worldopole/wiki/Adding-custom-page-to-your-project)
 - [Add Google Analytics tracking](https://github.com/brusselopole/Worldopole/wiki/Add-Google-Analytics-tracking)
 - [Change Pokémon Images](https://github.com/brusselopole/Worldopole/wiki/Change-Pokemon-Images)
